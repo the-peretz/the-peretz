@@ -1,0 +1,28 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1080" height="248" viewBox="0 0 1080 248">
+<title>ThePeretz — Self-hosted tools for developers</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#0c1324"/><stop offset="1" stop-color="#132f46"/></linearGradient>
+<linearGradient id="lid" x2="1" y2="1"><stop stop-color="#86ffe2"/><stop offset="1" stop-color="#45a3fa"/></linearGradient>
+<pattern id="grid" width="96" height="48" patternUnits="userSpaceOnUse"><path d="M0 0L96 48M0 48L96 0" stroke="#90c4ef" opacity=".13"/></pattern>
+<g id="layer" stroke-linejoin="round" stroke-width="2">
+<path d="M-112 0v14L0 70l112-56V0" fill="#132546"/>
+<path d="M0 56v14L112 14V0" fill="#0b1632"/>
+<path d="M-112 0L0-56 112 0 0 56Z"/>
+</g>
+</defs>
+<rect width="1080" height="248" rx="18" fill="url(#bg)"/>
+<path d="M572 0H1080V248H572Z" fill="url(#grid)"/>
+<g fill="none" stroke="#62ebd2" stroke-width="2">
+<path d="M624 168l96-48 60 30m144-16 84-42 72 36M720 240l120-60"/>
+<circle cx="624" cy="168" r="5"/><circle cx="720" cy="240" r="5"/>
+</g>
+<g transform="translate(864 76)">
+<use xlink:href="#layer" y="78" fill="#233d78" stroke="#788cff"/>
+<use xlink:href="#layer" y="39" fill="#245884" stroke="#53bcff"/>
+<use xlink:href="#layer" fill="url(#lid)" stroke="#a0ffef"/>
+<path d="M-30-12L-54 0l24 12m60-24L54 0 30 12M14-20L-14 20" stroke="#102942" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M54 37l14 12-14 12m22 0h23" fill="none" stroke="#74f7da" stroke-width="6"/>
+<text x="49" y="152" font-family="Arial, sans-serif" font-weight="bold" font-size="78" letter-spacing="-3" fill="#f1f7ff">ThePeretz</text>
+<text x="54" y="201" font-family="Arial, sans-serif" font-size="29" fill="#bcd7eb">Self-hosted tools for developers</text>
+</svg>
